@@ -1,0 +1,5 @@
+Universe: 1000000, operations: 1000000 INSERT + 1000000 SEARCH
+BitSet:              2.1243 ms
+std::set:            1508.35 ms
+std::unordered_set:  140.674 ms
+Sizes: 631976 631976 631976 (check 3000000)

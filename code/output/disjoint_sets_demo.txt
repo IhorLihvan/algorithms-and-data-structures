@@ -1,0 +1,14 @@
+Start: {a} {b} {c} {d} {e} {f} {g} {h} {i} {j} {k} 
+(d,i) union:  {a} {b} {c} {e} {f} {g} {h} {d, i} {j} {k} 
+(f,k) union:  {a} {b} {c} {e} {g} {h} {d, i} {j} {f, k} 
+(g,i) union:  {a} {b} {c} {e} {h} {d, g, i} {j} {f, k} 
+(b,g) union:  {a} {c} {e} {h} {b, d, g, i} {j} {f, k} 
+(a,h) union:  {c} {e} {a, h} {b, d, g, i} {j} {f, k} 
+(i,j) union:  {c} {e} {a, h} {b, d, g, i, j} {f, k} 
+(d,k) union:  {c} {e} {a, h} {b, d, f, g, i, j, k} 
+(b,j) same:   {c} {e} {a, h} {b, d, f, g, i, j, k} 
+(d,f) same:   {c} {e} {a, h} {b, d, f, g, i, j, k} 
+(g,j) same:   {c} {e} {a, h} {b, d, f, g, i, j, k} 
+(a,e) union:  {c} {a, e, h} {b, d, f, g, i, j, k} 
+Components: 3
+Union merged 8 times, |E| = 11

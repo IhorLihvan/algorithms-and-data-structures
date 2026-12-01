@@ -1,0 +1,12 @@
+Start: '648'
+Step 1: '6D8' (rule 5)
+Step 2: 'DD8' (rule 7)
+Step 3: 'DDD' (rule 9)
+Step 4: 'CDD' (rule 12)
+Step 5: 'CD' (rule 11)
+Step 6: 'C' (rule 11)
+Step 7: 'N' (rule 13)
+'7' -> 'N' : число
+'0120' -> 'N' : число
+'12a3' -> 'NaN' : не число
+'' -> '' : не число

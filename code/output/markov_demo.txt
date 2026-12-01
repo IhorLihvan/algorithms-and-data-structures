@@ -1,0 +1,25 @@
+Start: '11111-11'
+Step 1: '1111-1' (rule 1)
+Step 2: '111-' (rule 1)
+Step 3: '111' (rule 3)
+Result: '111', steps = 3
+Start: '11-1111'
+Step 1: '1-111' (rule 1)
+Step 2: '-11' (rule 1)
+Step 3: '-1' (rule 2)
+Step 4: '-' (rule 2)
+Step 5: '' (rule 3)
+Result: '', steps = 5
+Start: 'bacaabaa'
+Step 1: 'bacabaa' (rule 1)
+Step 2: 'bacbaa' (rule 1)
+Step 3: 'bcbaa' (rule 2)
+Step 4: 'bcba' (rule 3)
+Result: 'bcba', steps = 4
+Start: 'a'
+Step 1: 'aa' (rule 1)
+Step 2: 'aaa' (rule 1)
+Step 3: 'aaaa' (rule 1)
+Step 4: 'aaaaa' (rule 1)
+Step 5: 'aaaaaa' (rule 1)
+Result: 'aaaaaa', steps = 5 (limit reached)
