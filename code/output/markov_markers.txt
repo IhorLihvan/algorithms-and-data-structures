@@ -1,0 +1,27 @@
+Start: '1011'
+Step 1: '*1011' (rule 7)
+Step 2: '1*011' (rule 2)
+Step 3: '10*11' (rule 1)
+Step 4: '101*1' (rule 2)
+Step 5: '1011*' (rule 2)
+Step 6: '1011|' (rule 3)
+Step 7: '101|0' (rule 5)
+Step 8: '10|00' (rule 5)
+Step 9: '1100' (rule 4)
+Result: '1100', steps = 9
+Start: '11'
+Step 1: '*11' (rule 7)
+Step 2: '1*1' (rule 2)
+Step 3: '11*' (rule 2)
+Step 4: '11|' (rule 3)
+Step 5: '1|0' (rule 5)
+Step 6: '|00' (rule 5)
+Step 7: '100' (rule 6)
+Result: '100', steps = 7
+Start: '111'
+Step 1: '*111' (rule 3)
+Step 2: '11*11' (rule 1)
+Step 3: '1111*1' (rule 1)
+Step 4: '111111*' (rule 1)
+Step 5: '111111' (rule 2)
+Result: '111111', steps = 5

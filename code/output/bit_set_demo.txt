@@ -1,0 +1,10 @@
+S          = 0101100001001000, Size = 5
+Search(9)  = true
+Search(8)  = false
+Insert(4)  -> Size = 5
+Delete(3)  -> 0100100001001000
+Minimum    = 1
+Maximum    = 12
+Successor(4) = 9
+Successor(12) has value: false
+IsEmpty()  = true
