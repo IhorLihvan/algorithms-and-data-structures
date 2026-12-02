@@ -1,0 +1,5 @@
+Reverse('abb') = 'bba' in 12 steps
+Reverse('aabab') = 'babaa' in 23 steps
+Palindrome('abba') = 1 in 10 steps
+Palindrome('abaab') = 0 in 11 steps
+Palindrome('ababa') = 1 in 13 steps

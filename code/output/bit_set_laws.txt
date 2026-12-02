@@ -1,0 +1,13 @@
+A          = 0111100000000000
+B          = 0001110000000000
+A u B      = 0111110000000000
+A n B      = 0001100000000000
+A \ B      = 0110000000000000
+A xor B    = 0110010000000000
+not A      = 1000011111111111
+A in A u B = true
+A in B     = false
+|A u B| = 5, |A| + |B| - |A n B| = 5
+De Morgan  = true
+Distrib.   = true
+|not empty set over 70| = 70
