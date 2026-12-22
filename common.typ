@@ -98,8 +98,8 @@
   numbering: "1",
   outlined: false,
   block(width: 100%, align(left)[
-    *Теорема #context counter(figure.where(kind: "theorem")).display()*
-    #if source != none [#source]. #body
+    *Теорема #context counter(figure.where(kind: "theorem")).display()*#if source != none [ #source].
+    #body
   ]),
 )
 
